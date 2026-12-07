@@ -1,6 +1,5 @@
-<!-- Banner superior con degradado pastel -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd1dc,50:e0c3fc,100:c1f0dc&height=210&section=header&text=Hola,%20soy%20Fran%20✦&fontSize=48&fontColor=4a4063&animation=fadeIn&fontAlignY=38&desc=Frontend%20•%20UI/UX%20•%20Full-Stack%20•%20IoT&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffebf2,50:f1e4ff,100:e2faef&height=210&section=header&text=Hola,%20soy%20Fran%20✦&fontSize=48&fontColor=7d6b91&animation=fadeIn&fontAlignY=38&desc=Frontend%20•%20UI/UX%20•%20Full-Stack%20•%20IoT&descAlignY=60&descSize=18" width="100%" />
 </div>
 
 <!-- Texto animado -->
@@ -14,12 +13,8 @@
 
 ### 🫧 Sobre mí
 
-- 👩‍💻 **Analista Programadora** basada en Santiago, Chile 🇨🇱.
-- 🎨 Me enfoco en crear interfaces vivas, micro-interacciones y experiencias web/móviles que se sientan fluidas y con personalidad.
-- 🚀 Co-fundadora de **Codigo400**, donde armamos aplicaciones web y móviles a medida.
-- ⚡ Cuando no estoy peleando con CSS o Docker, estoy armando prototipos IoT con **ESP32**, modelando en **Blender** o entrenando en el gym.
-- 🐱 Dato clave: mis code reviews están supervisados por dos gatos.
-
+-**Analista Programadora** basada en Santiago, Chile 🇨🇱.
+- Me enfoco en crear interfaces vivas, micro-interacciones y experiencias web/móviles que se sientan fluidas y con personalidad.
 <br/>
 
 ### 🎀 Stack & Herramientas
@@ -95,5 +90,5 @@
 
 <!-- Ola inferior -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c1f0dc,50:e0c3fc,100:ffd1dc&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e2faef,50:f1e4ff,100:ffebf2&height=110&section=footer" width="100%" />
 </div>
