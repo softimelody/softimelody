@@ -11,9 +11,9 @@
 
 <br/>
 
-### 🫧 Sobre mí
+###  Sobre mí
 
--**Analista Programadora** basada en Santiago, Chile 🇨🇱.
+-**Analista Programadora** 
 - Me enfoco en crear interfaces vivas, micro-interacciones y experiencias web/móviles que se sientan fluidas y con personalidad.
 <br/>
 
@@ -60,7 +60,6 @@
 | :--- | :--- | :--- |
 | **ChromaPick (IoT)** | Prototipo de bodega inteligente con LEDs RGB direccionables, sensores IR e interfaz móvil. | `ESP32` `C++` `Flutter` `Figma` |
 | **Portafolio Interactivo** | Web personal con animaciones fluidas, selectores de color y componentes WebGL. | `React` `Tailwind` `Framer Motion` |
-| **LocalCash** | App nativa Android para gestión de finanzas personales con mapas interactivos. | `Java` `Android` `SQLite` |
 | **Codigo400** | Desarrollo de aplicaciones web y móviles a medida. | `Laravel` `React` `Docker` |
 
 <br/>
