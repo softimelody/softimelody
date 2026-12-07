@@ -68,22 +68,17 @@
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=softimelody&show_icons=true&hide_border=true&bg_color=00000000&title_color=b388eb&icon_color=ff9ebb&text_color=7a7a9d" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softimelody&layout=compact&hide_border=true&bg_color=00000000&title_color=b388eb&text_color=7a7a9d" />
+  <img src="https://streak-stats.demolab.com?user=softimelody&hide_border=true&background=00000000&ring=b388eb&fire=ff9ebb&currStreakLabel=b388eb&sideLabels=7a7a9d&currStreakNum=7d6b91&sideNums=7d6b91&dates=9a8c98" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 ### 💌 Conectemos
 
-<div align="center">
-  <a href="https://linkedin.com/in/TU_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-BDE0FE?style=for-the-badge&logo=linkedin&logoColor=4a4063" />
-  </a>
-  <a href="https://instagram.com/franniewhims" target="_blank">
+  <a href="https://instagram.com/chocofranm" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-FFD1DC?style=for-the-badge&logo=instagram&logoColor=4a4063" />
   </a>
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:chocofranm@gmail.com">
     <img src="https://img.shields.io/badge/Email-E0C3FC?style=for-the-badge&logo=gmail&logoColor=4a4063" />
   </a>
 </div>
