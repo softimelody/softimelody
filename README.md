@@ -13,7 +13,7 @@
 
 ###  Sobre mí
 
--**Analista Programadora** 
+- **Analista Programadora** 
 - Me enfoco en crear interfaces vivas, micro-interacciones y experiencias web/móviles que se sientan fluidas y con personalidad.
 <br/>
 
